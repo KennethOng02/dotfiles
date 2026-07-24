@@ -13,5 +13,5 @@ export PATH="/usr/local/opt/mysql@8.0/bin:$PATH"
 
 export PATH="$HOME/.local/bin:$PATH"
 
-export JAVA_HOME=$(/usr/libexec/java_home)
+export JAVA_HOME=$(/usr/libexec/java_home -v 25)
 export PATH=$JAVA_HOME/bin:$PATH

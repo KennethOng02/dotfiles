@@ -13,9 +13,9 @@ config.initial_rows = 28
 config.use_fancy_tab_bar = false
 
 -- or, changing the font size and color scheme.
-config.font_size = 14
+config.font_size = 12
 config.color_scheme = 'Dracula (Official)'
-config.font = wezterm.font('JetBrains Mono')
+config.font = wezterm.font("JetBrainsMono Nerd Font Mono", {weight="Regular", stretch="Normal", style="Normal"})
 config.window_decorations = "RESIZE"
 
 -- Finally, return the configuration to wezterm:

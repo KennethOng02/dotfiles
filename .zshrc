@@ -20,7 +20,8 @@ export CPPFLAGS="-I/opt/homebrew/opt/openjdk/include"
 [ -f /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh ] && \
     source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 
-# Shell completions
-# eval "$(zoxide init zsh)"
-# eval "$(uv generate-shell-completion zsh)"
-# eval "$(starship init zsh)"
+ZSH_THEME="robbyrussell"
+
+export ZSH="$HOME/.oh-my-zsh"
+
+source $ZSH/oh-my-zsh.sh
