@@ -1,2 +1,3 @@
-theme = Catppuccin Mocha
+theme = Dracula
 font-family = "JetBrainsMono Nerd Font Mono"
+macos-icon = xray

@@ -1,5 +1,5 @@
 -- Pull in the wezterm API
-local wezterm = require 'wezterm'
+local wezterm = require("wezterm")
 
 -- This will hold the configuration.
 local config = wezterm.config_builder()
@@ -14,9 +14,9 @@ config.use_fancy_tab_bar = false
 
 -- or, changing the font size and color scheme.
 config.font_size = 12
-config.color_scheme = 'Dracula (Official)'
-config.font = wezterm.font("JetBrainsMono Nerd Font Mono", {weight="Regular", stretch="Normal", style="Normal"})
-config.window_decorations = "RESIZE"
+config.color_scheme = "Dracula (Official)"
+config.font = wezterm.font("JetBrainsMono Nerd Font Mono", { weight = "Regular", stretch = "Normal", style = "Normal" })
+config.show_tab_index_in_tab_bar = false
 
 -- Finally, return the configuration to wezterm:
 return config
