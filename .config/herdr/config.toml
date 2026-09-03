@@ -1,0 +1,15 @@
+onboarding = false
+
+[keys]
+prefix = "ctrl+a"
+switch_workspace = "prefix+shift+1..9"
+
+[theme]
+name = "dracula"
+
+[ui.toast]
+delivery = "herdr"
+
+[ui]
+agent_panel_sort = "spaces"
+status_indicators = "symbols"
