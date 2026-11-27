@@ -4,12 +4,14 @@
 
 vim.keymap.set("i", "jk", "<Esc>")
 
-local function yank_path_with_line(modifier)
+local function yank_path(modifier, with_line)
   return function()
     local path = vim.fn.expand("%" .. modifier)
     local mode = vim.fn.mode()
     local text
-    if mode == "v" or mode == "V" or mode == "\22" then
+    if not with_line then
+      text = path
+    elseif mode == "v" or mode == "V" or mode == "\22" then
       local s, e = vim.fn.line("v"), vim.fn.line(".")
       if s > e then
         s, e = e, s
@@ -23,5 +25,7 @@ local function yank_path_with_line(modifier)
   end
 end
 
-vim.keymap.set({ "n", "x" }, "<leader>yr", yank_path_with_line(":."), { desc = "[Y]ank [R]elative path with line" })
-vim.keymap.set({ "n", "x" }, "<leader>ya", yank_path_with_line(":p"), { desc = "[Y]ank [A]bsolute path with line" })
+vim.keymap.set({ "n", "x" }, "<leader>yr", yank_path(":.", false), { desc = "[Y]ank [r]elative path" })
+vim.keymap.set({ "n", "x" }, "<leader>ya", yank_path(":p", false), { desc = "[Y]ank [a]bsolute path" })
+vim.keymap.set({ "n", "x" }, "<leader>yR", yank_path(":.", true), { desc = "[Y]ank [R]elative path with line" })
+vim.keymap.set({ "n", "x" }, "<leader>yA", yank_path(":p", true), { desc = "[Y]ank [A]bsolute path with line" })
